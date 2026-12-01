@@ -1,7 +1,6 @@
 -- Question:  How many duplicates are there?
 SELECT COUNT(*) AS all_rows,
-       COUNT(DISTINCT invoice_id) AS invoices,
-       COUNT(*) - COUNT(DISTINCT invoice_id) AS extra_copies
+       COUNT(*) - COUNT(DISTINCT invoice_id) AS duplicates
 FROM sales;
 
 -- Question: Are there any empty values?
